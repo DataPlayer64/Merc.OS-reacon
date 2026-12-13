@@ -30,3 +30,12 @@ FY2024 report	757 new reports
 FY2025 report	319 new reports
 
 These numbers represent reports, not confirmed alien encounters.
+
+Category	What we know ---------------              |---What we know---|              
+Unidentified objects                                     [Confirmed]
+Military UFO encounters                                  [Confirmed]
+Unexplained radar observations                           [Confirmed]
+Secret government UFO investigations                     [Confirmed]
+Recovered extraterrestrial spacecraft                    [Unverified]
+Confirmed extraterrestrial biological material           [Unverified]
+Confirmed alien visitation                               [No public proof]
