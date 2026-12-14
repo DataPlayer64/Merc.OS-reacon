@@ -5,13 +5,13 @@
     {
       "id": "A1",
       "type": "folder",
-      "title": "TEST FILES & TXT FOLDER/",
+      "title": "Idk what to name this yet/",
       "parentId": null,
       "entries": [
         {
           "id": "B1",
           "type": "file",
-          "title": "TEXT FILE RANDOM",
+          "title": "SKINWALKER SM",
           "date": "7/13/25",
           "parentId": "A1",
           "file": "TEXT FILE RANDOM.txt"
