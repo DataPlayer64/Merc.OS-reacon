@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "adsb-radar",
+      "name": "ADSB.lol Radar",
+      "version": "1.0.0",
+      "desc": "Live airspace contacts, military filter, and callsign tracker",
+      "file": "plugins/adsb-radar.js",
+      "sha256": ""
+    }
+  ]
+}
